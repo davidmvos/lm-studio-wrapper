@@ -1,6 +1,13 @@
 lms\_api\_wrapper package
 =========================
 
+Client
+------
+
+.. autoclass:: lms_api_wrapper.Client
+   :members:
+   :special-members: __init__
+
 Submodules
 ----------
 

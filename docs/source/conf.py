@@ -23,5 +23,6 @@ exclude_patterns = []
 
 # -- Options for HTML output -------------------------------------------------
 
-html_theme = 'traditional'
+html_theme = 'basic'
 html_static_path = ['_static']
+html_css_files = ['custom.css']

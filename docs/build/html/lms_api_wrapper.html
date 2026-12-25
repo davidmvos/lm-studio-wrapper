@@ -7,7 +7,8 @@
 
     <title>lms_api_wrapper package &#8212; lm-studio-wrapper 0.3.0 documentation</title>
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8e8a900e" />
-    <link rel="stylesheet" type="text/css" href="_static/traditional.css?v=f6356284" />
+    <link rel="stylesheet" type="text/css" href="_static/basic.css?v=29da98fa" />
+    <link rel="stylesheet" type="text/css" href="_static/custom.css?v=a1acfbfb" />
     <script src="_static/documentation_options.js?v=e259d695"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
@@ -15,23 +16,34 @@
     <link rel="search" title="Search" href="search.html" />
     <link rel="prev" title="lms_api_wrapper" href="modules.html" /> 
   </head><body>
-    <div class="related" role="navigation" aria-label="Related">
-      <h3>Navigation</h3>
-      <ul>
-        <li class="right" style="margin-right: 10px">
-          <a href="genindex.html" title="General Index"
-             accesskey="I">index</a></li>
-        <li class="right" >
-          <a href="py-modindex.html" title="Python Module Index"
-             >modules</a> |</li>
-        <li class="right" >
-          <a href="modules.html" title="lms_api_wrapper"
-             accesskey="P">previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">lm-studio-wrapper 0.3.0 documentation</a> &#187;</li>
-          <li class="nav-item nav-item-1"><a href="modules.html" accesskey="U">lms_api_wrapper</a> &#187;</li>
-        <li class="nav-item nav-item-this"><a href="">lms_api_wrapper package</a></li> 
-      </ul>
-    </div>  
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="index.html">
+      <span class="site-brand-name">lm-studio-wrapper</span>
+      <span class="site-brand-section">Documentation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="index.html">Overview</a>
+      <a href="modules.html">API Reference</a>
+      <a href="genindex.html">Index</a>
+      <a href="search.html">Search</a>
+    </nav>
+    <span class="site-release" aria-label="Documentation version">0.3.0</span>
+  </div>
+</header>
+
+
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="index.html">lm-studio-wrapper 0.3.0 documentation</a></li>
+    
+    <li><a href="modules.html">lms_api_wrapper</a></li>
+    
+    <li aria-current="page">lms_api_wrapper package</li>
+  </ol>
+</nav>
+
+  
 
     <div class="document">
       <div class="documentwrapper">
@@ -40,6 +52,140 @@
             
   <section id="lms-api-wrapper-package">
 <h1>lms_api_wrapper package<a class="headerlink" href="#lms-api-wrapper-package" title="Link to this heading">¶</a></h1>
+<section id="client">
+<h2>Client<a class="headerlink" href="#client" title="Link to this heading">¶</a></h2>
+<dl class="py class">
+<dt class="sig sig-object py" id="lms_api_wrapper.Client">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">lms_api_wrapper.</span></span><span class="sig-name descname"><span class="pre">Client</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">api_url</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'http://127.0.0.1:1234/api/v1/'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">api_key</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">default_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">context_length</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.Client" title="Link to this definition">¶</a></dt>
+<dd><dl class="py class">
+<dt class="sig sig-object py" id="lms_api_wrapper.Client.ModelType">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">ModelType</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.Client.ModelType" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.Client.__init__">
+<span class="sig-name descname"><span class="pre">__init__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">api_url</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'http://127.0.0.1:1234/api/v1/'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">api_key</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">default_model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">context_length</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.Client.__init__" title="Link to this definition">¶</a></dt>
+<dd><p>A client representing a connection to LM Studios web server.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>api_url</strong> (<em>str</em>) – Base URL of the API (defaults to localhost port 1234)</p></li>
+<li><p><strong>api_key</strong> (<em>str</em>) – (Optional) API key to use (if set to None no API key will be used)</p></li>
+<li><p><strong>default_model</strong> (<em>str</em>) – (Optional) Name of the default model (can be changed with <cite>set_model</cite>)</p></li>
+<li><p><strong>context_length</strong> (<em>int</em>) – (Optional) Context length that will be used when loading the default model (can be changed with <cite>set_context_length</cite>)</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.Client.list_loaded_models">
+<span class="sig-name descname"><span class="pre">list_loaded_models</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#lms_api_wrapper.Client.list_loaded_models" title="Link to this definition">¶</a></dt>
+<dd><p>Gets the names of the currently loaded models</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns list[str]<span class="colon">:</span></dt>
+<dd class="field-odd"><p>List with the model keys of the models that are currently loaded</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.Client.list_loaded_models_full">
+<span class="sig-name descname"><span class="pre">list_loaded_models_full</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">object</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#lms_api_wrapper.Client.list_loaded_models_full" title="Link to this definition">¶</a></dt>
+<dd><p>Gets the full information of the currently loaded models</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns list[dict[str, object]]<span class="colon">:</span></dt>
+<dd class="field-odd"><p>List containing the models as an object</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.Client.list_models">
+<span class="sig-name descname"><span class="pre">list_models</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">dict</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#lms_api_wrapper.Client.list_models" title="Link to this definition">¶</a></dt>
+<dd><p>Lists all downloaded models</p>
+<dl class="field-list simple">
+<dt class="field-odd">Returns list[dict]<span class="colon">:</span></dt>
+<dd class="field-odd"><p>List of the dowloaded models</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.Client.list_models_of_type">
+<span class="sig-name descname"><span class="pre">list_models_of_type</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">model_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">object</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#lms_api_wrapper.Client.list_models_of_type" title="Link to this definition">¶</a></dt>
+<dd><p>List all downloaded models, filtered by type.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Params str | ModelType model_type<span class="colon">:</span></dt>
+<dd class="field-odd"><p>The type of the model. Use the helper enum class <cite>ModelType</cite>.</p>
+</dd>
+<dt class="field-even">Returns list[dict[str, object]]<span class="colon">:</span></dt>
+<dd class="field-even"><p></p></dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.Client.load_default_model">
+<span class="sig-name descname"><span class="pre">load_default_model</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.Client.load_default_model" title="Link to this definition">¶</a></dt>
+<dd><p>Load the default model.</p>
+<p>The default model is defined in the <cite>default_model</cite> attribute and can be set with the <cite>set_model</cite> method.</p>
+<p>It will be loaded with the context length that was defined at the object’s initialization. The context length is stored in the <cite>context_length</cite> attribute and can be changed with the <cite>set_context_length</cite> method.</p>
+<p>Note that this will not load the default model if another model with the same key is already loaded, even if the loaded model has another context length.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.Client.load_model">
+<span class="sig-name descname"><span class="pre">load_model</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">context_length</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#lms_api_wrapper.Client.load_model" title="Link to this definition">¶</a></dt>
+<dd><p>Load a model with the given context length.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>model</strong> (<em>str</em>) – The models key</p></li>
+<li><p><strong>context_length</strong> (<em>int</em><em> | </em><em>None</em>) – (Optional) length of the context</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.Client.set_context_length">
+<span class="sig-name descname"><span class="pre">set_context_length</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">context_length</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#lms_api_wrapper.Client.set_context_length" title="Link to this definition">¶</a></dt>
+<dd><p>Set the context length of the model. Note that this won’t change the context length of the model if it was already loaded.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.Client.set_model">
+<span class="sig-name descname"><span class="pre">set_model</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#lms_api_wrapper.Client.set_model" title="Link to this definition">¶</a></dt>
+<dd><p>Set the key of the default model.</p>
+<p>Note that this won’t actually load the model nor change the currently loaded model.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><p><strong>model</strong> (<em>str</em>) – The models key</p>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.Client.unload_all_models">
+<span class="sig-name descname"><span class="pre">unload_all_models</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#lms_api_wrapper.Client.unload_all_models" title="Link to this definition">¶</a></dt>
+<dd><p>Unloads all currently loaded models</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.Client.unload_default_model">
+<span class="sig-name descname"><span class="pre">unload_default_model</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.Client.unload_default_model" title="Link to this definition">¶</a></dt>
+<dd><p>Unloads the default model. Note that this will unload the currently set default model as per the <cite>default_model</cite> attribute.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.Client.unload_model">
+<span class="sig-name descname"><span class="pre">unload_model</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">None</span></span></span><a class="headerlink" href="#lms_api_wrapper.Client.unload_model" title="Link to this definition">¶</a></dt>
+<dd><p>Unload a model</p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
 <section id="submodules">
 <h2>Submodules<a class="headerlink" href="#submodules" title="Link to this heading">¶</a></h2>
 </section>
@@ -47,7 +193,7 @@
 <span id="lms-api-wrapper-chat-module"></span><h2>lms_api_wrapper.chat module<a class="headerlink" href="#module-lms_api_wrapper.chat" title="Link to this heading">¶</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="lms_api_wrapper.chat.Chat">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">lms_api_wrapper.chat.</span></span><span class="sig-name descname"><span class="pre">Chat</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">client</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Client</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">system_prompt</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stream</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">store</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">repeat_penalty</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.chat.Chat" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">lms_api_wrapper.chat.</span></span><span class="sig-name descname"><span class="pre">Chat</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">client</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#lms_api_wrapper.Client" title="lms_api_wrapper.Client"><span class="pre">Client</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">system_prompt</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stream</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">store</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">repeat_penalty</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.chat.Chat" title="Link to this definition">¶</a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="lms_api_wrapper.chat.Chat.chat">
@@ -108,7 +254,7 @@
 
 <dl class="py class">
 <dt class="sig sig-object py" id="lms_api_wrapper.decisions.Decision">
-<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">lms_api_wrapper.decisions.</span></span><span class="sig-name descname"><span class="pre">Decision</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">client</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Client</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.decisions.Decision" title="Link to this definition">¶</a></dt>
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">lms_api_wrapper.decisions.</span></span><span class="sig-name descname"><span class="pre">Decision</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">client</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#lms_api_wrapper.Client" title="lms_api_wrapper.Client"><span class="pre">Client</span></a></span></em>, <em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.decisions.Decision" title="Link to this definition">¶</a></dt>
 <dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
 <dl class="py method">
 <dt class="sig sig-object py" id="lms_api_wrapper.decisions.Decision.decide">
@@ -242,6 +388,25 @@
     <h3><a href="index.html">Table of Contents</a></h3>
     <ul>
 <li><a class="reference internal" href="#">lms_api_wrapper package</a><ul>
+<li><a class="reference internal" href="#client">Client</a><ul>
+<li><a class="reference internal" href="#lms_api_wrapper.Client"><code class="docutils literal notranslate"><span class="pre">Client</span></code></a><ul>
+<li><a class="reference internal" href="#lms_api_wrapper.Client.ModelType"><code class="docutils literal notranslate"><span class="pre">Client.ModelType</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.Client.__init__"><code class="docutils literal notranslate"><span class="pre">Client.__init__()</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.Client.list_loaded_models"><code class="docutils literal notranslate"><span class="pre">Client.list_loaded_models()</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.Client.list_loaded_models_full"><code class="docutils literal notranslate"><span class="pre">Client.list_loaded_models_full()</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.Client.list_models"><code class="docutils literal notranslate"><span class="pre">Client.list_models()</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.Client.list_models_of_type"><code class="docutils literal notranslate"><span class="pre">Client.list_models_of_type()</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.Client.load_default_model"><code class="docutils literal notranslate"><span class="pre">Client.load_default_model()</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.Client.load_model"><code class="docutils literal notranslate"><span class="pre">Client.load_model()</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.Client.set_context_length"><code class="docutils literal notranslate"><span class="pre">Client.set_context_length()</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.Client.set_model"><code class="docutils literal notranslate"><span class="pre">Client.set_model()</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.Client.unload_all_models"><code class="docutils literal notranslate"><span class="pre">Client.unload_all_models()</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.Client.unload_default_model"><code class="docutils literal notranslate"><span class="pre">Client.unload_default_model()</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.Client.unload_model"><code class="docutils literal notranslate"><span class="pre">Client.unload_model()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#submodules">Submodules</a></li>
 <li><a class="reference internal" href="#module-lms_api_wrapper.chat">lms_api_wrapper.chat module</a><ul>
 <li><a class="reference internal" href="#lms_api_wrapper.chat.Chat"><code class="docutils literal notranslate"><span class="pre">Chat</span></code></a><ul>
@@ -324,23 +489,6 @@
         </div>
       </div>
       <div class="clearer"></div>
-    </div>
-    <div class="related" role="navigation" aria-label="Related">
-      <h3>Navigation</h3>
-      <ul>
-        <li class="right" style="margin-right: 10px">
-          <a href="genindex.html" title="General Index"
-             >index</a></li>
-        <li class="right" >
-          <a href="py-modindex.html" title="Python Module Index"
-             >modules</a> |</li>
-        <li class="right" >
-          <a href="modules.html" title="lms_api_wrapper"
-             >previous</a> |</li>
-        <li class="nav-item nav-item-0"><a href="index.html">lm-studio-wrapper 0.3.0 documentation</a> &#187;</li>
-          <li class="nav-item nav-item-1"><a href="modules.html" >lms_api_wrapper</a> &#187;</li>
-        <li class="nav-item nav-item-this"><a href="">lms_api_wrapper package</a></li> 
-      </ul>
     </div>
     <div class="footer" role="contentinfo">
     &#169; Copyright 2026, FuchsCrafter.

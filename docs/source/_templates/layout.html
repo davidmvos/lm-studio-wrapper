@@ -1,0 +1,35 @@
+{% extends "!basic/layout.html" %}
+
+{% block header %}
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="{{ pathto(root_doc)|e }}">
+      <span class="site-brand-name">{{ project|e }}</span>
+      <span class="site-brand-section">Documentation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="{{ pathto(root_doc)|e }}">Overview</a>
+      <a href="{{ pathto('modules')|e }}">API Reference</a>
+      <a href="{{ pathto('genindex')|e }}">Index</a>
+      <a href="{{ pathto('search')|e }}">Search</a>
+    </nav>
+    <span class="site-release" aria-label="Documentation version">{{ release|e }}</span>
+  </div>
+</header>
+{% endblock %}
+
+{% block relbar1 %}
+{% if pagename != root_doc %}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="{{ pathto(root_doc)|e }}">{{ shorttitle|e }}</a></li>
+    {% for parent in parents %}
+    <li><a href="{{ parent.link|e }}">{{ parent.title }}</a></li>
+    {% endfor %}
+    <li aria-current="page">{{ title|e }}</li>
+  </ol>
+</nav>
+{% endif %}
+{% endblock %}
+
+{% block relbar2 %}{% endblock %}
