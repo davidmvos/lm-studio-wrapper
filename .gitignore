@@ -3,6 +3,9 @@
 # User-Specific
 .env
 .vscode/
+!docs/build/
+docs/build/*
+!docs/build/html/
 
 
 # Byte-compiled / optimized / DLL files
