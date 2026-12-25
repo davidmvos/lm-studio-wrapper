@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>lms_api_wrapper package &#8212; lm-studio-wrapper 0.3.0 documentation</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8e8a900e" />
+    <link rel="stylesheet" type="text/css" href="_static/traditional.css?v=f6356284" />
+    <script src="_static/documentation_options.js?v=e259d695"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="prev" title="lms_api_wrapper" href="modules.html" /> 
+  </head><body>
+    <div class="related" role="navigation" aria-label="Related">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             accesskey="I">index</a></li>
+        <li class="right" >
+          <a href="py-modindex.html" title="Python Module Index"
+             >modules</a> |</li>
+        <li class="right" >
+          <a href="modules.html" title="lms_api_wrapper"
+             accesskey="P">previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="index.html">lm-studio-wrapper 0.3.0 documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="modules.html" accesskey="U">lms_api_wrapper</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">lms_api_wrapper package</a></li> 
+      </ul>
+    </div>  
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="lms-api-wrapper-package">
+<h1>lms_api_wrapper package<a class="headerlink" href="#lms-api-wrapper-package" title="Link to this heading">¶</a></h1>
+<section id="submodules">
+<h2>Submodules<a class="headerlink" href="#submodules" title="Link to this heading">¶</a></h2>
+</section>
+<section id="module-lms_api_wrapper.chat">
+<span id="lms-api-wrapper-chat-module"></span><h2>lms_api_wrapper.chat module<a class="headerlink" href="#module-lms_api_wrapper.chat" title="Link to this heading">¶</a></h2>
+<dl class="py class">
+<dt class="sig sig-object py" id="lms_api_wrapper.chat.Chat">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">lms_api_wrapper.chat.</span></span><span class="sig-name descname"><span class="pre">Chat</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">client</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Client</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">system_prompt</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stream</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">store</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">repeat_penalty</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.chat.Chat" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.chat.Chat.chat">
+<span class="sig-name descname"><span class="pre">chat</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pInput</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pMax_tokens</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">-1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pReasoning_effort</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.chat.Chat.chat" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.chat.Chat.response_to_str">
+<span class="property"><span class="k"><span class="pre">static</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">response_to_str</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">response</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.chat.Chat.response_to_str" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.chat.Chat.stream">
+<span class="sig-name descname"><span class="pre">stream</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pInput</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pEvent_handlers</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">callable</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pMax_tokens</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">-1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pReasoning_effort</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.chat.Chat.stream" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="lms_api_wrapper.chat.ReasoningEffort">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">lms_api_wrapper.chat.</span></span><span class="sig-name descname"><span class="pre">ReasoningEffort</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.chat.ReasoningEffort" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">StrEnum</span></code></p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.chat.ReasoningEffort.HIGH">
+<span class="sig-name descname"><span class="pre">HIGH</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'high'</span></span><a class="headerlink" href="#lms_api_wrapper.chat.ReasoningEffort.HIGH" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.chat.ReasoningEffort.LOW">
+<span class="sig-name descname"><span class="pre">LOW</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'low'</span></span><a class="headerlink" href="#lms_api_wrapper.chat.ReasoningEffort.LOW" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.chat.ReasoningEffort.MEDIUM">
+<span class="sig-name descname"><span class="pre">MEDIUM</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'medium'</span></span><a class="headerlink" href="#lms_api_wrapper.chat.ReasoningEffort.MEDIUM" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.chat.ReasoningEffort.OFF">
+<span class="sig-name descname"><span class="pre">OFF</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'off'</span></span><a class="headerlink" href="#lms_api_wrapper.chat.ReasoningEffort.OFF" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.chat.ReasoningEffort.ON">
+<span class="sig-name descname"><span class="pre">ON</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'on'</span></span><a class="headerlink" href="#lms_api_wrapper.chat.ReasoningEffort.ON" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+</section>
+<section id="module-lms_api_wrapper.decisions">
+<span id="lms-api-wrapper-decisions-module"></span><h2>lms_api_wrapper.decisions module<a class="headerlink" href="#module-lms_api_wrapper.decisions" title="Link to this heading">¶</a></h2>
+<dl class="py class">
+<dt class="sig sig-object py" id="lms_api_wrapper.decisions.Choice">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">lms_api_wrapper.decisions.</span></span><span class="sig-name descname"><span class="pre">Choice</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">question</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">criteria</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.decisions.Choice" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#lms_api_wrapper.decisions.Question" title="lms_api_wrapper.decisions.Question"><code class="xref py py-class docutils literal notranslate"><span class="pre">Question</span></code></a></p>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="lms_api_wrapper.decisions.Decision">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">lms_api_wrapper.decisions.</span></span><span class="sig-name descname"><span class="pre">Decision</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">client</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">Client</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">model</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.decisions.Decision" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.decisions.Decision.decide">
+<span class="sig-name descname"><span class="pre">decide</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">question</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#lms_api_wrapper.decisions.Question" title="lms_api_wrapper.decisions.Question"><span class="pre">Question</span></a></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">questions</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#lms_api_wrapper.decisions.Question" title="lms_api_wrapper.decisions.Question"><span class="pre">Question</span></a></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.decisions.Decision.decide" title="Link to this definition">¶</a></dt>
+<dd><p>Let the decision model decide.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><ul class="simple">
+<li><p><strong>question</strong> (<a class="reference internal" href="#lms_api_wrapper.decisions.Question" title="lms_api_wrapper.decisions.Question"><em>Question</em></a>) – At least one question is required</p></li>
+<li><p><strong>questions</strong> (<a class="reference internal" href="#lms_api_wrapper.decisions.Question" title="lms_api_wrapper.decisions.Question"><em>Question</em></a>) – (Optional) Any more questions</p></li>
+</ul>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.decisions.Decision.setState">
+<span class="sig-name descname"><span class="pre">setState</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">state</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.decisions.Decision.setState" title="Link to this definition">¶</a></dt>
+<dd><p>Set the state that the decision is in.</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="lms_api_wrapper.decisions.Noul">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">lms_api_wrapper.decisions.</span></span><span class="sig-name descname"><span class="pre">Noul</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">question</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">true</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">false</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.decisions.Noul" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#lms_api_wrapper.decisions.Question" title="lms_api_wrapper.decisions.Question"><code class="xref py py-class docutils literal notranslate"><span class="pre">Question</span></code></a></p>
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="lms_api_wrapper.decisions.Question">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">lms_api_wrapper.decisions.</span></span><span class="sig-name descname"><span class="pre">Question</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">question</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">question_type</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#lms_api_wrapper.decisions.Question.QuestionType" title="lms_api_wrapper.decisions.Question.QuestionType"><span class="pre">QuestionType</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'noul'</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.decisions.Question" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<dl class="py class">
+<dt class="sig sig-object py" id="lms_api_wrapper.decisions.Question.QuestionType">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">QuestionType</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.decisions.Question.QuestionType" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">StrEnum</span></code></p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.decisions.Question.QuestionType.CHOICE">
+<span class="sig-name descname"><span class="pre">CHOICE</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'choice'</span></span><a class="headerlink" href="#lms_api_wrapper.decisions.Question.QuestionType.CHOICE" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.decisions.Question.QuestionType.NOUL">
+<span class="sig-name descname"><span class="pre">NOUL</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'noul'</span></span><a class="headerlink" href="#lms_api_wrapper.decisions.Question.QuestionType.NOUL" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.decisions.Question.QuestionType.SCORE">
+<span class="sig-name descname"><span class="pre">SCORE</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'score'</span></span><a class="headerlink" href="#lms_api_wrapper.decisions.Question.QuestionType.SCORE" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="lms_api_wrapper.decisions.Question.serialize">
+<span class="sig-name descname"><span class="pre">serialize</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span></span></span><a class="headerlink" href="#lms_api_wrapper.decisions.Question.serialize" title="Link to this definition">¶</a></dt>
+<dd><p>Serializes the object for usage in the request to the server.</p>
+</dd></dl>
+
+</dd></dl>
+
+<dl class="py class">
+<dt class="sig sig-object py" id="lms_api_wrapper.decisions.Score">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">lms_api_wrapper.decisions.</span></span><span class="sig-name descname"><span class="pre">Score</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">question</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">criteria</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">tuple</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">list</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#lms_api_wrapper.decisions.Score" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <a class="reference internal" href="#lms_api_wrapper.decisions.Question" title="lms_api_wrapper.decisions.Question"><code class="xref py py-class docutils literal notranslate"><span class="pre">Question</span></code></a></p>
+</dd></dl>
+
+</section>
+<section id="module-lms_api_wrapper.stream_events">
+<span id="lms-api-wrapper-stream-events-module"></span><h2>lms_api_wrapper.stream_events module<a class="headerlink" href="#module-lms_api_wrapper.stream_events" title="Link to this heading">¶</a></h2>
+<dl class="py class">
+<dt class="sig sig-object py" id="lms_api_wrapper.stream_events.StreamEvent">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">lms_api_wrapper.stream_events.</span></span><span class="sig-name descname"><span class="pre">StreamEvent</span></span><a class="headerlink" href="#lms_api_wrapper.stream_events.StreamEvent" title="Link to this definition">¶</a></dt>
+<dd><p>Bases: <code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></p>
+<p>Enum Constants for the chat stream api</p>
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.stream_events.StreamEvent.CHAT">
+<span class="sig-name descname"><span class="pre">CHAT</span></span><a class="headerlink" href="#lms_api_wrapper.stream_events.StreamEvent.CHAT" title="Link to this definition">¶</a></dt>
+<dd><p>alias of <code class="xref py py-class docutils literal notranslate"><span class="pre">__Chat</span></code></p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.stream_events.StreamEvent.ERROR">
+<span class="sig-name descname"><span class="pre">ERROR</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'error'</span></span><a class="headerlink" href="#lms_api_wrapper.stream_events.StreamEvent.ERROR" title="Link to this definition">¶</a></dt>
+<dd></dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.stream_events.StreamEvent.MESSAGE">
+<span class="sig-name descname"><span class="pre">MESSAGE</span></span><a class="headerlink" href="#lms_api_wrapper.stream_events.StreamEvent.MESSAGE" title="Link to this definition">¶</a></dt>
+<dd><p>alias of <code class="xref py py-class docutils literal notranslate"><span class="pre">__Message</span></code></p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.stream_events.StreamEvent.MODEL_LOAD">
+<span class="sig-name descname"><span class="pre">MODEL_LOAD</span></span><a class="headerlink" href="#lms_api_wrapper.stream_events.StreamEvent.MODEL_LOAD" title="Link to this definition">¶</a></dt>
+<dd><p>alias of <code class="xref py py-class docutils literal notranslate"><span class="pre">__ModelLoad</span></code></p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.stream_events.StreamEvent.PROMPT_PROCESSING">
+<span class="sig-name descname"><span class="pre">PROMPT_PROCESSING</span></span><a class="headerlink" href="#lms_api_wrapper.stream_events.StreamEvent.PROMPT_PROCESSING" title="Link to this definition">¶</a></dt>
+<dd><p>alias of <code class="xref py py-class docutils literal notranslate"><span class="pre">__PromptProcessing</span></code></p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.stream_events.StreamEvent.REASONING">
+<span class="sig-name descname"><span class="pre">REASONING</span></span><a class="headerlink" href="#lms_api_wrapper.stream_events.StreamEvent.REASONING" title="Link to this definition">¶</a></dt>
+<dd><p>alias of <code class="xref py py-class docutils literal notranslate"><span class="pre">__Reasoning</span></code></p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="lms_api_wrapper.stream_events.StreamEvent.TOOL_CALL">
+<span class="sig-name descname"><span class="pre">TOOL_CALL</span></span><a class="headerlink" href="#lms_api_wrapper.stream_events.StreamEvent.TOOL_CALL" title="Link to this definition">¶</a></dt>
+<dd><p>alias of <code class="xref py py-class docutils literal notranslate"><span class="pre">__ToolCall</span></code></p>
+</dd></dl>
+
+</dd></dl>
+
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="index.html">Table of Contents</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">lms_api_wrapper package</a><ul>
+<li><a class="reference internal" href="#submodules">Submodules</a></li>
+<li><a class="reference internal" href="#module-lms_api_wrapper.chat">lms_api_wrapper.chat module</a><ul>
+<li><a class="reference internal" href="#lms_api_wrapper.chat.Chat"><code class="docutils literal notranslate"><span class="pre">Chat</span></code></a><ul>
+<li><a class="reference internal" href="#lms_api_wrapper.chat.Chat.chat"><code class="docutils literal notranslate"><span class="pre">Chat.chat()</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.chat.Chat.response_to_str"><code class="docutils literal notranslate"><span class="pre">Chat.response_to_str()</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.chat.Chat.stream"><code class="docutils literal notranslate"><span class="pre">Chat.stream()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#lms_api_wrapper.chat.ReasoningEffort"><code class="docutils literal notranslate"><span class="pre">ReasoningEffort</span></code></a><ul>
+<li><a class="reference internal" href="#lms_api_wrapper.chat.ReasoningEffort.HIGH"><code class="docutils literal notranslate"><span class="pre">ReasoningEffort.HIGH</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.chat.ReasoningEffort.LOW"><code class="docutils literal notranslate"><span class="pre">ReasoningEffort.LOW</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.chat.ReasoningEffort.MEDIUM"><code class="docutils literal notranslate"><span class="pre">ReasoningEffort.MEDIUM</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.chat.ReasoningEffort.OFF"><code class="docutils literal notranslate"><span class="pre">ReasoningEffort.OFF</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.chat.ReasoningEffort.ON"><code class="docutils literal notranslate"><span class="pre">ReasoningEffort.ON</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-lms_api_wrapper.decisions">lms_api_wrapper.decisions module</a><ul>
+<li><a class="reference internal" href="#lms_api_wrapper.decisions.Choice"><code class="docutils literal notranslate"><span class="pre">Choice</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.decisions.Decision"><code class="docutils literal notranslate"><span class="pre">Decision</span></code></a><ul>
+<li><a class="reference internal" href="#lms_api_wrapper.decisions.Decision.decide"><code class="docutils literal notranslate"><span class="pre">Decision.decide()</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.decisions.Decision.setState"><code class="docutils literal notranslate"><span class="pre">Decision.setState()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#lms_api_wrapper.decisions.Noul"><code class="docutils literal notranslate"><span class="pre">Noul</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.decisions.Question"><code class="docutils literal notranslate"><span class="pre">Question</span></code></a><ul>
+<li><a class="reference internal" href="#lms_api_wrapper.decisions.Question.QuestionType"><code class="docutils literal notranslate"><span class="pre">Question.QuestionType</span></code></a><ul>
+<li><a class="reference internal" href="#lms_api_wrapper.decisions.Question.QuestionType.CHOICE"><code class="docutils literal notranslate"><span class="pre">Question.QuestionType.CHOICE</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.decisions.Question.QuestionType.NOUL"><code class="docutils literal notranslate"><span class="pre">Question.QuestionType.NOUL</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.decisions.Question.QuestionType.SCORE"><code class="docutils literal notranslate"><span class="pre">Question.QuestionType.SCORE</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#lms_api_wrapper.decisions.Question.serialize"><code class="docutils literal notranslate"><span class="pre">Question.serialize()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#lms_api_wrapper.decisions.Score"><code class="docutils literal notranslate"><span class="pre">Score</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-lms_api_wrapper.stream_events">lms_api_wrapper.stream_events module</a><ul>
+<li><a class="reference internal" href="#lms_api_wrapper.stream_events.StreamEvent"><code class="docutils literal notranslate"><span class="pre">StreamEvent</span></code></a><ul>
+<li><a class="reference internal" href="#lms_api_wrapper.stream_events.StreamEvent.CHAT"><code class="docutils literal notranslate"><span class="pre">StreamEvent.CHAT</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.stream_events.StreamEvent.ERROR"><code class="docutils literal notranslate"><span class="pre">StreamEvent.ERROR</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.stream_events.StreamEvent.MESSAGE"><code class="docutils literal notranslate"><span class="pre">StreamEvent.MESSAGE</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.stream_events.StreamEvent.MODEL_LOAD"><code class="docutils literal notranslate"><span class="pre">StreamEvent.MODEL_LOAD</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.stream_events.StreamEvent.PROMPT_PROCESSING"><code class="docutils literal notranslate"><span class="pre">StreamEvent.PROMPT_PROCESSING</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.stream_events.StreamEvent.REASONING"><code class="docutils literal notranslate"><span class="pre">StreamEvent.REASONING</span></code></a></li>
+<li><a class="reference internal" href="#lms_api_wrapper.stream_events.StreamEvent.TOOL_CALL"><code class="docutils literal notranslate"><span class="pre">StreamEvent.TOOL_CALL</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Previous topic</h4>
+    <p class="topless"><a href="modules.html"
+                          title="previous chapter">lms_api_wrapper</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>This Page</h3>
+    <ul class="this-page-menu">
+      <li><a href="_sources/lms_api_wrapper.rst.txt"
+            rel="nofollow">Show Source</a></li>
+    </ul>
+   </div>
+<search id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>
+    <div class="related" role="navigation" aria-label="Related">
+      <h3>Navigation</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="General Index"
+             >index</a></li>
+        <li class="right" >
+          <a href="py-modindex.html" title="Python Module Index"
+             >modules</a> |</li>
+        <li class="right" >
+          <a href="modules.html" title="lms_api_wrapper"
+             >previous</a> |</li>
+        <li class="nav-item nav-item-0"><a href="index.html">lm-studio-wrapper 0.3.0 documentation</a> &#187;</li>
+          <li class="nav-item nav-item-1"><a href="modules.html" >lms_api_wrapper</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href="">lms_api_wrapper package</a></li> 
+      </ul>
+    </div>
+    <div class="footer" role="contentinfo">
+    &#169; Copyright 2026, FuchsCrafter.
+      Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.2.0.
+    </div>
+  </body>
+</html>
